@@ -35,6 +35,7 @@ in your main project, Create Runner class inherit from RunnerBase.
     }
 
 in main program, Create runner by calling
+
     var basePath = AppDomain.CurrentDomain.SetupInformation.ApplicationBase;
     var cachePath = Path.Combine(AppDomain.CurrentDomain.SetupInformation.ApplicationBase, "ShadowCopyCache");
     var pluginPath = Path.Combine(AppDomain.CurrentDomain.SetupInformation.ApplicationBase, "Plugins");
