@@ -1,7 +1,7 @@
 # Using SharpUtility.MEF
 
 Useage:
-create InterfaceProject, define your baseclass.
+create InterfaceProject, define baseclass.
 
     public abstract class Export : ExporterBase
     {
@@ -22,7 +22,7 @@ create PluginProject, create plugin class inherit from Export class above.
         }
     }
 
-in your main project, Create Runner class inherit from RunnerBase.
+in main project, Create Runner class inherit from RunnerBase.
 
     public class Runner : RunnerBase<Export>
     {
